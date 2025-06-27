@@ -45,8 +45,6 @@ Desde então, a linguagem passou por várias revisões:
 
 Apesar de sua idade, C continua sendo uma das linguagens mais influentes e amplamente utilizadas, servindo de base para muitas outras linguagens modernas, como **C++**, **Objective-C**, **C#**, e influenciando até linguagens como **Java** e **Python**.
 
----
-
 ### 1.2 A Linguagem de Programação C
 Breve histórico, principais características e por que a linguagem C continua sendo relevante.
 
