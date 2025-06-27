@@ -3,13 +3,11 @@
 ## Índice
 
 ### 1. Introdução
-- [1.1 Programação e Linguagens de Programação](#11-programação-e-linguagens-de-programação)
-- [1.2 A Linguagem de Programação C](#12-a-linguagem-de-programação-c)
-- [1.3 Um Primeiro Programa](#13-um-primeiro-programa)
-- [1.4 Variações do "Hello World"](#14-variações-do-hello-world)
-- [1.5 Um Exemplo Numérico](#15-um-exemplo-numérico)
-- [1.6 Outra Versão da Tabela de Conversão](#16-outra-versão-da-tabela-de-conversão)
-- [1.7 Organização do Texto](#17-organização-do-texto)
+- [1.1 Um Primeiro Programa](#11-um-primeiro-programa)
+- [1.2 Variações do "Hello World"](#12-variações-do-hello-world)
+- [1.3 Um Exemplo Numérico](#13-um-exemplo-numérico)
+- [1.4 Outra Versão da Tabela de Conversão](#14-outra-versão-da-tabela-de-conversão)
+- [1.5 Organização do Texto](#15-organização-do-texto)
 
 ### 2. Tipos, Operadores e Expressões
 - [2.1 Identificadores](#21-identificadores)
@@ -27,8 +25,6 @@
 ---
 
 ## 1. Introdução
-
-# Introdução Histórica à Linguagem de Programação C
 
 A linguagem C tem suas raízes no final da década de 1960 e início da década de 1970, um período de intensa experimentação no desenvolvimento de linguagens de programação e sistemas operacionais. Sua criação está profundamente ligada à evolução do sistema operacional **Unix** e aos esforços de pesquisa nos **Bell Labs**, nos Estados Unidos.
 
