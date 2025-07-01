@@ -1,29 +1,5 @@
 # 📘 Introdução à Programação em C
 
-## Índice
-
-### 1. Introdução
-- [1.1 Um Primeiro Programa](#11-um-primeiro-programa)
-- [1.2 Variações do "Hello World"](#12-variações-do-hello-world)
-- [1.3 Um Exemplo Numérico](#13-um-exemplo-numérico)
-- [1.4 Outra Versão da Tabela de Conversão](#14-outra-versão-da-tabela-de-conversão)
-- [1.5 Organização do Texto](#15-organização-do-texto)
-
-### 2. Tipos, Operadores e Expressões
-- [2.1 Identificadores](#21-identificadores)
-- [2.2 Tipos](#22-tipos)
-- [2.3 Constantes](#23-constantes)
-- [2.4 Constantes Simbólicas](#24-constantes-simbólicas)
-- [2.5 Especificadores de Conversão do `printf`](#25-especificadores-de-conversão-do-printf)
-- [2.6 Declarações](#26-declarações)
-- [2.7 Operações Aritméticas](#27-operações-aritméticas)
-- [2.8 Operadores Relacionais e Lógicos](#28-operadores-relacionais-e-lógicos)
-- [2.9 Operadores Bitwise](#29-operadores-bitwise)
-- [2.10 Operadores de Atribuição](#210-operadores-de-atribuição)
-- [2.11 Conversões de Tipo e Casts](#211-conversões-de-tipo-e-casts)
-
----
-
 ## 1. Introdução
 
 A linguagem C tem suas raízes no final da década de 1960 e início da década de 1970, um período de intensa experimentação no desenvolvimento de linguagens de programação e sistemas operacionais. Sua criação está profundamente ligada à evolução do sistema operacional **Unix** e aos esforços de pesquisa nos **Bell Labs**, nos Estados Unidos.
