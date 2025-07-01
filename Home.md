@@ -55,27 +55,25 @@ O código-fonte é armazenado em arquivos de texto simples, normalmente utilizan
 
 Hoje em dia, a maioria dos ambientes de desenvolvimento (IDEs) já inclui um editor apropriado. No entanto, também é possível utilizar editores de texto simples fornecidos pelo sistema operacional. Alguns exemplos:
 
-  --  UNIX/Linux: ed, vi, vim, emacs, nano, nedit
+  - **UNIX/Linux**: `ed`, `vi`, `vim`, `emacs`, `nano`, `nedit`
+  - **Windows**: `Bloco de Notas` (Notepad)
+  - **MS-DOS**: `edit`
+  - **OS/2**: `E`, `EPM`
 
-    --Windows: Bloco de Notas (Notepad)
+Os arquivos-fonte em C costumam ter a extensão `.c`, o que facilita sua identificação. É uma boa prática nomear o arquivo de forma que o nome reflita o propósito do programa.
 
-    --MS-DOS: edit
-
-    --OS/2: E, EPM
-
-Os arquivos-fonte em C costumam ter a extensão .c, o que facilita sua identificação. É uma boa prática nomear o arquivo de forma que o nome reflita o propósito do programa.
-2. Compilação
+### 2. Compilação
 
 O computador não compreende diretamente linguagens de alto nível como C. Por isso, o código-fonte precisa ser traduzido para linguagem de máquina antes de ser executado. Essa tradução é realizada por um compilador.
 
-O compilador lê o arquivo .c e gera um arquivo objeto contendo as instruções equivalentes em linguagem de máquina. Esse novo arquivo geralmente tem a mesma base de nome, mas com extensão .o (em sistemas UNIX) ou .obj (em sistemas Windows).
+O compilador lê o arquivo `.c` e gera um arquivo objeto contendo as instruções equivalentes em linguagem de máquina. Esse novo arquivo geralmente tem a mesma base de nome, mas com extensão `.o` (em sistemas UNIX) ou `.obj` (em sistemas Windows).
 
-### Montagem (Linkagem)
+### 3. Montagem (Linkagem)
 
 Na última etapa, chamada montagem ou ligação (linkagem), todas as partes do programa (arquivos objeto e bibliotecas) são reunidas para formar o executável final.
 
-A linguagem C conta com uma biblioteca padrão que inclui funções já compiladas para tarefas comuns, como entrada e saída de dados. A função printf mencionada anteriormente, por exemplo, pertence a essa biblioteca.
+A linguagem C conta com uma biblioteca padrão que inclui funções já compiladas para tarefas comuns, como entrada e saída de dados. A função `printf` mencionada anteriormente, por exemplo, pertence a essa biblioteca.
 
 Assim, o arquivo objeto gerado durante a compilação é combinado com o código objeto das bibliotecas necessárias para gerar o arquivo executável.
 
-💡 Observação: Em muitos compiladores modernos, especialmente em sistemas como MS-DOS e Windows, os passos de compilação e linkagem são executados automaticamente como uma única ação.
+> 💡 **Observação**: Em muitos compiladores modernos, especialmente em sistemas como MS-DOS e Windows, os passos de compilação e linkagem são executados automaticamente como uma única ação.
