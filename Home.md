@@ -1,7 +1,5 @@
 # 📘 Introdução à Programação em C
 
-## 1. Introdução
-
 A linguagem C tem suas raízes no final da década de 1960 e início da década de 1970, um período de intensa experimentação no desenvolvimento de linguagens de programação e sistemas operacionais. Sua criação está profundamente ligada à evolução do sistema operacional **Unix** e aos esforços de pesquisa nos **Bell Labs**, nos Estados Unidos.
 
 Tudo começou com a linguagem **BCPL (Basic Combined Programming Language)**, desenvolvida em 1966 por **Martin Richards** para facilitar a escrita de compiladores. A partir dela, **Ken Thompson** criou, em 1969, uma linguagem simplificada chamada **B**, usada para programar as primeiras versões do Unix em um computador DEC PDP-7. No entanto, B apresentava limitações, especialmente no que se refere ao suporte para tipos de dados e operações de baixo nível.
