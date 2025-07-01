@@ -37,4 +37,20 @@ Embora C seja uma linguagem de alto nível, ela preserva diversas característic
 
 Assim, a linguagem C combina o poder das linguagens de baixo nível com a estrutura e legibilidade das linguagens de alto nível, mantendo-se relevante até os dias de hoje.
 
+## Criação de um programa em C
 
+A criação de um programa de computador geralmente envolve uma série de etapas bem definidas. A seguir, descrevemos as fases principais do desenvolvimento de um programa em linguagem C.
+
+### 1. Edição
+
+O primeiro passo consiste em escrever o código-fonte do programa, utilizando um editor de texto. Esse código contém instruções precisas que serão interpretadas e executadas posteriormente pelo computador.
+
+Por exemplo, a seguinte linha de código em C exibe uma mensagem na tela:
+
+```c
+printf("Isto é uma mensagem");
+```
+
+O código-fonte é armazenado em arquivos de texto simples, normalmente utilizando o padrão ASCII (American Standard Code for Information Interchange). Por isso, editores de texto comuns que utilizam formatação especial (como negrito, sublinhado, etc.) não são adequados.
+
+Hoje em dia, a maioria dos ambientes de desenvolvimento (IDEs) já inclui um editor apropriado. No entanto, também é possível utilizar editores de texto simples fornecidos pelo sistema operacional. Alguns exemplos:
