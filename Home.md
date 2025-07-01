@@ -19,12 +19,22 @@ Desde então, a linguagem passou por várias revisões:
 
 Apesar de sua idade, C continua sendo uma das linguagens mais influentes e amplamente utilizadas, servindo de base para muitas outras linguagens modernas, como **C++**, **Objective-C**, **C#**, e influenciando até linguagens como **Java** e **Python**.
 
-### 1.3 Um Primeiro Programa
-```c
-#include <stdio.h>
+## Características da linguagem C
 
-int main() {
-    printf("Olá, mundo!\n");
-    return 0;
-}
+Atualmente, existe uma grande variedade de linguagens de programação de alto nível, como BASIC, Pascal, C, C++, Java, entre outras. Todas elas podem ser utilizadas para resolver a maioria dos problemas de programação. No entanto, há várias razões pelas quais a linguagem **C** continua sendo a preferida de muitos programadores:
+
+- **Potência e flexibilidade**: C tem sido empregada em uma ampla gama de aplicações, incluindo o desenvolvimento de sistemas operacionais, editores de texto, gráficos, bancos de dados, compiladores de outras linguagens, entre outros.
+- **Popularidade**: há uma enorme disponibilidade de compiladores, bibliotecas, ferramentas de apoio ao desenvolvimento, além de uma comunidade ativa. C é especialmente popular em ambientes UNIX.
+- **Portabilidade**: programas escritos em C podem ser compilados e executados em diferentes sistemas com poucas ou nenhuma modificação, graças à padronização promovida pelo **ANSI C**.
+- **Simplicidade**: a linguagem possui um conjunto reduzido de palavras-chave, o que facilita seu aprendizado.
+- **Estrutura e modularidade**: os programas em C podem ser organizados em funções e módulos, permitindo maior clareza, reaproveitamento de código e facilidade de manutenção.
+
+Essas características fazem da linguagem C uma excelente escolha para quem deseja aprender programação ou desenvolver aplicações robustas e eficientes.
+
+Embora C seja uma linguagem de alto nível, ela preserva diversas características de linguagens de baixo nível, o que permite acesso direto à memória e controle fino do hardware. Por isso, C é frequentemente classificada como uma linguagem de **nível médio**.
+
+É comum ouvir falar de linguagens como **C++** e **Java**, além do paradigma da **programação orientada a objetos**. Nesse contexto, vale destacar que **C++ é uma extensão de C**, ou seja, quase todo código escrito em C é válido em C++ (embora o contrário nem sempre seja verdade). Já o Java, apesar de ter uma estrutura mais restrita e totalmente orientada a objetos, também se inspira fortemente na sintaxe de C.
+
+Assim, a linguagem C combina o poder das linguagens de baixo nível com a estrutura e legibilidade das linguagens de alto nível, mantendo-se relevante até os dias de hoje.
+
 
