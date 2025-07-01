@@ -77,3 +77,13 @@ A linguagem C conta com uma biblioteca padrão que inclui funções já compilad
 Assim, o arquivo objeto gerado durante a compilação é combinado com o código objeto das bibliotecas necessárias para gerar o arquivo executável.
 
 > 💡 **Observação**: Em muitos compiladores modernos, especialmente em sistemas como MS-DOS e Windows, os passos de compilação e linkagem são executados automaticamente como uma única ação.
+
+## Primeiros passos com C
+
+A seguir, apresentamos o programa mais simples possível em linguagem C:
+
+```c
+void main()
+{
+}
+```
