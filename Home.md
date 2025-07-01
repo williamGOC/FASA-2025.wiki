@@ -83,7 +83,52 @@ Assim, o arquivo objeto gerado durante a compilação é combinado com o código
 A seguir, apresentamos o programa mais simples possível em linguagem C:
 
 ```c
-void main()
-{
+void main() {
+
 }
 ```
+Todo programa em C deve conter uma e apenas uma função `main()`. Essa função é o ponto de entrada do programa e deve conter uma sequência de comandos delimitada por `{` e `}`. Esses comandos definem as ações que o programa deve executar.
+
+### Comentários em C
+
+Em C, é possível inserir comentários em qualquer parte do código usando os símbolos `/*` e `*/`. O compilador ignora todo o texto contido entre esses delimitadores.
+
+Adicionar comentários não afeta o tamanho dos arquivos objeto ou executáveis, nem reduz a performance do programa. Veja o exemplo abaixo:
+
+```c
+/* Meu primeiro programa em C */
+void main() {
+
+}
+/* Outro comentário */
+/* ...
+   e mais um comentário */
+```
+
+> ⚠️ **Atenção**: Não é permitido aninhar comentários. O exemplo a seguir é **inválido**:
+
+```c
+/* Meu primeiro programa em C */
+void main() {
+
+}
+/* Outro comentário /* Comentário ilegal */ */
+/* ...
+   e outro comentário */
+```
+
+### Um exemplo com saída na tela
+
+Agora, vejamos um programa um pouco mais útil. O exemplo abaixo usa a função `printf`, definida na biblioteca padrão `stdio.h`, para exibir uma mensagem na tela:
+```c
+/* Meu primeiro programa em C */
+#include <stdio.h>
+
+void main() {
+    printf("Minha primeira mensagem na tela\n\n");
+}
+
+```
+Neste exemplo, `#include <stdio.h>` informa ao compilador que será utilizada a biblioteca padrão de entrada e saída, onde está definida a função `printf`.
+
+A sequência `\n` dentro da string representa uma **quebra de linha**.
