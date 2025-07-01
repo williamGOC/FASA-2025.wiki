@@ -70,10 +70,12 @@ O computador não compreende diretamente linguagens de alto nível como C. Por i
 
 O compilador lê o arquivo .c e gera um arquivo objeto contendo as instruções equivalentes em linguagem de máquina. Esse novo arquivo geralmente tem a mesma base de nome, mas com extensão .o (em sistemas UNIX) ou .obj (em sistemas Windows).
 
-3. Montagem (Linkagem)
+### Montagem (Linkagem)
 
 Na última etapa, chamada montagem ou ligação (linkagem), todas as partes do programa (arquivos objeto e bibliotecas) são reunidas para formar o executável final.
 
 A linguagem C conta com uma biblioteca padrão que inclui funções já compiladas para tarefas comuns, como entrada e saída de dados. A função printf mencionada anteriormente, por exemplo, pertence a essa biblioteca.
 
 Assim, o arquivo objeto gerado durante a compilação é combinado com o código objeto das bibliotecas necessárias para gerar o arquivo executável.
+
+💡 Observação: Em muitos compiladores modernos, especialmente em sistemas como MS-DOS e Windows, os passos de compilação e linkagem são executados automaticamente como uma única ação.
