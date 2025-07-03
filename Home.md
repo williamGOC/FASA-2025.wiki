@@ -173,3 +173,76 @@ Todo programa escrito em C é constituído, basicamente, pelos seguintes element
 
 - **Declarações e definições de funções**  
   Todo programa precisa definir ao menos a função `main()`, e pode incluir diversas outras funções auxiliares.
+
+A seguir, temos um programa em C que avalia a expressão `3 * 5 ; 32 / 4`:
+
+```c
+/* Avaliando uma expressão */
+#include <stdio.h>
+
+int main() {
+    int a, b, c = 5;
+
+    a = 3 * c;     // a = 3 * 5 = 15
+    b = 32 / 4;    // b = 8
+    c = a - b;     // c = 15 - 8 = 7
+
+    printf("O valor da expressão é: %d\n", c);
+
+    return 0;
+}
+```
+## Variáveis e Constantes
+
+Os programas utilizam diferentes tipos de dados, e por isso precisam de mecanismos para armazenar os valores que manipulam. Em C, isso é feito por meio de **variáveis** e **constantes**.
+
+- **Variável**: É um espaço na memória que armazena um valor que pode ser lido e modificado durante a execução do programa.
+- **Constante**: É um valor fixo, que não pode ser alterado depois de definido.
+
+### 3.3.1 Variáveis
+
+Toda variável deve ser **declarada antes de ser usada** no programa. Ao declarar uma variável, informamos ao compilador que ele deve reservar um espaço na memória para armazenar um dado de certo tipo.
+
+#### Exemplo:
+
+```c
+int a, b, c;
+```
+
+Nesse exemplo, são declaradas três variáveis do tipo inteiro: `a`, `b` e `c`.
+A declaração de uma variável consiste em atribuir um **nome significativo** à variável e especificar o **tipo de dado** dos valores que ela irá armazenar.
+
+### Sintaxe básica para declarar uma única variável:
+
+```c
+tipo_dado nome_da_variavel;
+```
+
+Além disso, é possível declarar **várias variáveis do mesmo tipo** em uma única instrução, separando os nomes das variáveis por vírgulas:
+
+```c
+tipo_dado variavel1, variavel2, variavel3;
+```
+
+Opcionalmente, é possível **atribuir um valor inicial** à variável no momento da sua declaração.
+
+### Sintaxe:
+
+```c
+tipo_dado nome_da_variavel = valor_inicial;
+```
+
+## Constantes
+
+A linguagem C aceita dois tipos principais de constantes: **literais** e **simbólicas**.
+
+### Constantes literais
+
+Uma **constante literal** é todo valor que aparece diretamente no código-fonte, sempre que necessário em uma operação. Essas constantes são escritas literalmente, ou seja, como estão.
+
+#### Exemplo:
+
+```c
+int cont = 20;
+cont = cont + 3;
+```
