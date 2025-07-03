@@ -132,3 +132,44 @@ void main() {
 Neste exemplo, `#include <stdio.h>` informa ao compilador que será utilizada a biblioteca padrão de entrada e saída, onde está definida a função `printf`.
 
 A sequência `\n` dentro da string representa uma **quebra de linha**.
+
+## Identificadores
+
+Um **identificador** em uma linguagem de programação é o nome usado para se referir a um valor constante, uma variável, uma estrutura de dados ou uma função dentro de um programa.
+
+Em C, um identificador é composto por uma sequência de letras (`a-z`, `A-Z`), dígitos (`0-9`) e o caractere sublinhado (`_`), com as seguintes regras:
+
+- Deve **sempre começar** com uma letra ou um sublinhado (`_`).
+- **Não pode conter espaços em branco**.
+- É sensível a maiúsculas e minúsculas, ou seja, os identificadores `contador`, `Contador` e `CONTADOR` são considerados diferentes.
+
+Além disso, os compiladores geralmente impõem um **limite de comprimento** para os identificadores — normalmente até **32 caracteres**.
+
+> ❌ **Importante**: Não é permitido utilizar **palavras reservadas** da linguagem C como identificadores.
+
+De acordo com o padrão **ANSI C**, a linguagem define exatamente **32 palavras reservadas**, listadas a seguir:
+
+| Palavra-chave | Palavra-chave | Palavra-chave | Palavra-chave |
+|---------------|---------------|---------------|---------------|
+| `auto`        | `break`       | `case`        | `char`        |
+| `const`       | `continue`    | `default`     | `do`          |
+| `double`      | `else`        | `enum`        | `extern`      |
+| `float`       | `for`         | `goto`        | `if`          |
+| `int`         | `long`        | `register`    | `return`      |
+| `short`       | `signed`      | `sizeof`      | `static`      |
+| `struct`      | `switch`      | `typedef`     | `union`       |
+| `unsigned`    | `void`        | `volatile`    | `while`       |
+
+
+## Estrutura de um programa em C
+
+Todo programa escrito em C é constituído, basicamente, pelos seguintes elementos:
+
+- **Diretivas do pré-processador**  
+  Instruções iniciadas com `#`, como `#include`, usadas para incluir bibliotecas ou definir macros.
+
+- **Definições de tipos de dados**  
+  Uso de `typedef`, `struct`, `enum`, entre outros, para declarar novos tipos.
+
+- **Declarações e definições de funções**  
+  Todo programa precisa definir ao menos a função `main()`, e pode incluir diversas outras funções auxiliares.
